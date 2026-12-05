@@ -1,0 +1,16 @@
+menu "CookieOS Workstation Drivers"
+
+config CKOS
+    bool "CookieOS driver support"
+    default y
+    help
+      Enable CookieOS-specific kernel drivers.
+
+config CKOS_OSDATA
+    bool "/proc/osdata support"
+    depends on CKOS
+    default y
+    help
+      Expose CookieOS system information through /proc/osdata.
+
+endmenu
