@@ -13,4 +13,15 @@ config CKOS_OSDATA
     help
       Expose CookieOS system information through /proc/osdata.
 
+config CKOS_ID
+    tristate "CookieOS kernel identity"
+    depends on PROC_FS
+    depends on CKOS
+    default m
+    help
+      Provides CookieOS kernel identity information
+      through /proc/cookieos.
+
+      If unsure, leave it as a module.
+
 endmenu
