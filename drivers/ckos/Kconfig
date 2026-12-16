@@ -24,4 +24,10 @@ config CKOS_ID
 
       If unsure, leave it as a module.
 
+config CKOS_SECURITY
+  tristate "CookieOS security module"
+  default m
+  help
+    provides CookieOS Security.
+
 endmenu
