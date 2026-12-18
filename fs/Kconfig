@@ -9,6 +9,8 @@ menu "File systems"
 config DCACHE_WORD_ACCESS
        bool
 
+source "fs/smfs/Kconfig"
+
 config VALIDATE_FS_PARSER
 	bool "Validate filesystem parameter description"
 	help

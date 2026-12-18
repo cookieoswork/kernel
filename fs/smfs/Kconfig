@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-2.0-only
+#
+# SMFS1 --- The Damn Small Filesystem
+#
+
+config SMFS_FS
+    tristate "SMFS filesystem support"
+    default y
+
+config SMFS_MINI
+    bool "SMFS Mini (RAM-backed)"
+    depends on SMFS_FS
+    default y
+    help
+      Enable the lightweight RAM-backed SMFS implementation.
