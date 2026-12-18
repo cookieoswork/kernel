@@ -30,4 +30,13 @@ config CKOS_SECURITY
   help
     provides CookieOS Security.
 
+config CKOS_PANIC_CTRL_F5F5
+    bool "CookieOS Ctrl+F5+F5 Panic Controller"
+    default y
+    depends on INPUT
+    help
+      Enable the CookieOS keyboard panic controller.
+
+      Press Ctrl+F5 twice to trigger a kernel panic.
+
 endmenu
