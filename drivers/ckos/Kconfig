@@ -39,4 +39,10 @@ config CKOS_PANIC_CTRL_F5F5
 
       Press Ctrl+F5 twice to trigger a kernel panic.
 
+config CKOS_NAME
+  string "CookieOS kernel name"
+  default "CookieOS 11"
+  help
+    Sets the name of the CookieOS kernel.
+
 endmenu
