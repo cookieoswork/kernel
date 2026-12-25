@@ -45,4 +45,15 @@ config CKOS_NAME
   help
     Sets the name of the CookieOS kernel.
 
+
+config CKOS_SYSFS
+  bool "CookieOS sysfs interface"
+  depends on CKOS
+  depends on SYSFS
+  default y
+  help
+    Expose CookieOS kernel information through
+    /sys/kernel/cookieos.
+
+    
 endmenu
