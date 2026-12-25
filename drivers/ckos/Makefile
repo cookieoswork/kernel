@@ -8,3 +8,4 @@ obj-$(CONFIG_CKOS_PANIC_CTRL_F5F5) += paniconctrlf5f5.o
 obj-y += kver.o
 obj-y += emergency_reboot.o
 obj-$(CONFIG_CKOS_SYSFS) += sysfs.o
+obj-y += retail.o
